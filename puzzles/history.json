@@ -1,5 +1,5 @@
 {
-  "lastCategory": "matchstick",
+  "lastCategory": "word-puzzle",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -115,7 +115,8 @@
     "BP-20261127-Q9IV",
     "BP-20261127-MNK5",
     "BP-20261127-IGKH",
-    "BP-20261128-PEU6"
+    "BP-20261128-PEU6",
+    "BP-20261128-7YFZ"
   ],
   "categoryCounts": {
     "geometry": 12,
@@ -127,6 +128,6 @@
     "missing-number": 11,
     "number-sequence": 12,
     "visual-pattern": 11,
-    "word-puzzle": 11
+    "word-puzzle": 12
   }
 }
