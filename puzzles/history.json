@@ -1,5 +1,5 @@
 {
-  "lastCategory": "visual-pattern",
+  "lastCategory": "visual-iq",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -118,7 +118,8 @@
     "BP-20261128-PEU6",
     "BP-20261128-7YFZ",
     "BP-20261128-12HU",
-    "BP-20261129-31DX"
+    "BP-20261129-31DX",
+    "BP-20261129-SUI1"
   ],
   "categoryCounts": {
     "geometry": 12,
@@ -126,7 +127,7 @@
     "matchstick": 12,
     "logic": 12,
     "clock-calendar": 12,
-    "visual-iq": 11,
+    "visual-iq": 12,
     "missing-number": 11,
     "number-sequence": 12,
     "visual-pattern": 12,
