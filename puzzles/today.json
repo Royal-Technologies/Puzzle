@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261128-12HU",
-  "category": "matchstick",
-  "subtype": "move-matches",
+  "puzzleId": "BP-20261129-31DX",
+  "category": "visual-pattern",
+  "subtype": "complete-series",
   "difficulty": "hard",
-  "layout": "illuminated-manuscript",
-  "theme": "classic-ivory",
+  "layout": "architectural-pillars",
+  "theme": "desert-amber",
   "answerVerified": true,
-  "answer": "Rearrange carefully — create 3 separate or overlapping unit squares.",
-  "hint": "You are allowed to move exactly 3 matchstick(s).",
+  "answer": "Up (⬆) — 90° clockwise continuous rotation completes a full cycle",
+  "hint": "Track the clockwise rotation angle (90° at each step).",
   "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261128-12HU.png",
-  "generatedAt": "2026-11-29T01:46:39.369+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261129-31DX.png",
+  "generatedAt": "2026-11-29T11:59:48.883+06:00"
 }
