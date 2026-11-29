@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261129-SUI1",
-  "category": "visual-iq",
-  "subtype": "shape-analogy",
+  "puzzleId": "BP-20261129-U9B6",
+  "category": "geometry",
+  "subtype": "area-perimeter",
   "difficulty": "hard",
-  "layout": "scenic-crimson-horizon",
-  "theme": "classic-ivory",
+  "layout": "scenic-medina-sanctuary",
+  "theme": "royal-emerald",
   "answerVerified": true,
-  "answer": "Option D (SQUARE with inner CIRCLE — the inner and outer shapes swap positions: the inside shape becomes the outer container, and the outer container moves inside)",
-  "hint": "Examine the relationship between Figure 1 and Figure 2: how do the outer and inner shapes transform?",
-  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "108 cm²",
+  "hint": "Area = large rectangle − small rectangle cut out",
+  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261129-SUI1.png",
-  "generatedAt": "2026-11-29T21:36:31.315+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261129-U9B6.png",
+  "generatedAt": "2026-11-30T02:13:31.776+06:00"
 }

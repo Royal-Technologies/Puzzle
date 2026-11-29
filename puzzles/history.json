@@ -1,5 +1,5 @@
 {
-  "lastCategory": "visual-iq",
+  "lastCategory": "geometry",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -119,10 +119,11 @@
     "BP-20261128-7YFZ",
     "BP-20261128-12HU",
     "BP-20261129-31DX",
-    "BP-20261129-SUI1"
+    "BP-20261129-SUI1",
+    "BP-20261129-U9B6"
   ],
   "categoryCounts": {
-    "geometry": 12,
+    "geometry": 13,
     "sudoku": 12,
     "matchstick": 12,
     "logic": 12,
