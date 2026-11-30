@@ -1,5 +1,5 @@
 {
-  "lastCategory": "geometry",
+  "lastCategory": "sudoku",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -120,11 +120,12 @@
     "BP-20261128-12HU",
     "BP-20261129-31DX",
     "BP-20261129-SUI1",
-    "BP-20261129-U9B6"
+    "BP-20261129-U9B6",
+    "BP-20261130-534Y"
   ],
   "categoryCounts": {
     "geometry": 13,
-    "sudoku": 12,
+    "sudoku": 13,
     "matchstick": 12,
     "logic": 12,
     "clock-calendar": 12,
