@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261130-534Y",
-  "category": "sudoku",
-  "subtype": "classic-9x9",
+  "puzzleId": "BP-20261130-GPA5",
+  "category": "number-sequence",
+  "subtype": "fibonacci",
   "difficulty": "hard",
-  "layout": "alhambra-palace",
-  "theme": "andalusian-olive",
+  "layout": "scenic-medina-sanctuary",
+  "theme": "midnight-navy",
   "answerVerified": true,
-  "answer": "See the completed solution grid.",
-  "hint": "Start with rows, columns, or boxes that have the most given numbers.",
-  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "204, 330",
+  "hint": "Add the last two numbers to get the next.",
+  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261130-534Y.png",
-  "generatedAt": "2026-11-30T12:40:39.463+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261130-GPA5.png",
+  "generatedAt": "2026-12-01T01:18:41.952+06:00"
 }

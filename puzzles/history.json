@@ -1,5 +1,5 @@
 {
-  "lastCategory": "sudoku",
+  "lastCategory": "number-sequence",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -121,7 +121,8 @@
     "BP-20261129-31DX",
     "BP-20261129-SUI1",
     "BP-20261129-U9B6",
-    "BP-20261130-534Y"
+    "BP-20261130-534Y",
+    "BP-20261130-GPA5"
   ],
   "categoryCounts": {
     "geometry": 13,
@@ -131,7 +132,7 @@
     "clock-calendar": 12,
     "visual-iq": 12,
     "missing-number": 11,
-    "number-sequence": 12,
+    "number-sequence": 13,
     "visual-pattern": 12,
     "word-puzzle": 12
   }
