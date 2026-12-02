@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261202-X647",
-  "category": "visual-iq",
-  "subtype": "spatial-rotation",
+  "puzzleId": "BP-20261202-20B0",
+  "category": "word-puzzle",
+  "subtype": "word-chain",
   "difficulty": "hard",
-  "layout": "scenic-crimson-horizon",
-  "theme": "ottoman-turquoise",
+  "layout": "geometric-mandala",
+  "theme": "desert-amber",
   "answerVerified": true,
-  "answer": "Option C (Exact 90° clockwise rotation — notice that the red dot and arm preserve their true relative positions without being mirrored)",
-  "hint": "Follow the orientation of the red dot: when rotating 90° clockwise, track where the dot moves.",
+  "answer": "COLD ➔ CORD ➔ CARD ➔ WARD ➔ WARM",
+  "hint": "Each step must be a valid English dictionary word.",
   "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261202-X647.png",
-  "generatedAt": "2026-12-02T16:31:07.266+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261202-20B0.png",
+  "generatedAt": "2026-12-03T02:29:02.061+06:00"
 }
