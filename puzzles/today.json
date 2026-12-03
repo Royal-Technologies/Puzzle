@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261203-PHLG",
-  "category": "geometry",
-  "subtype": "shaded-region",
+  "puzzleId": "BP-20261203-IAG4",
+  "category": "missing-number",
+  "subtype": "number-triangle",
   "difficulty": "hard",
-  "layout": "illuminated-manuscript",
-  "theme": "desert-amber",
+  "layout": "octagram-medallion",
+  "theme": "royal-emerald",
   "answerVerified": true,
-  "answer": "123.5 cm²",
-  "hint": "Shaded = Rectangle area − Triangle area",
-  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "24 (Rule: Top × (Left + Right) = 4 × (3 + 3) = 24)",
+  "hint": "Multiply the top apex number by the sum of the bottom two numbers.",
+  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261203-PHLG.png",
-  "generatedAt": "2026-12-03T13:29:06.738+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261203-IAG4.png",
+  "generatedAt": "2026-12-03T20:49:46.315+06:00"
 }
