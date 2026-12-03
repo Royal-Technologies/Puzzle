@@ -1,5 +1,5 @@
 {
-  "lastCategory": "word-puzzle",
+  "lastCategory": "geometry",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -127,10 +127,11 @@
     "BP-20261201-261B",
     "BP-20261202-IFW2",
     "BP-20261202-X647",
-    "BP-20261202-20B0"
+    "BP-20261202-20B0",
+    "BP-20261203-PHLG"
   ],
   "categoryCounts": {
-    "geometry": 13,
+    "geometry": 14,
     "sudoku": 13,
     "matchstick": 13,
     "logic": 13,

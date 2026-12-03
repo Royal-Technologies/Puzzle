@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261202-20B0",
-  "category": "word-puzzle",
-  "subtype": "word-chain",
+  "puzzleId": "BP-20261203-PHLG",
+  "category": "geometry",
+  "subtype": "shaded-region",
   "difficulty": "hard",
-  "layout": "geometric-mandala",
+  "layout": "illuminated-manuscript",
   "theme": "desert-amber",
   "answerVerified": true,
-  "answer": "COLD ➔ CORD ➔ CARD ➔ WARD ➔ WARM",
-  "hint": "Each step must be a valid English dictionary word.",
-  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "123.5 cm²",
+  "hint": "Shaded = Rectangle area − Triangle area",
+  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261202-20B0.png",
-  "generatedAt": "2026-12-03T02:29:02.061+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261203-PHLG.png",
+  "generatedAt": "2026-12-03T13:29:06.738+06:00"
 }
