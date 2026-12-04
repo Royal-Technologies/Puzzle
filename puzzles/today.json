@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261204-DQS1",
-  "category": "visual-pattern",
-  "subtype": "shape-transform",
+  "puzzleId": "BP-20261204-XDV4",
+  "category": "sudoku",
+  "subtype": "classic-9x9",
   "difficulty": "hard",
-  "layout": "scenic-crimson-horizon",
-  "theme": "royal-maroon",
+  "layout": "iznik-tiles",
+  "theme": "classic-ivory",
   "answerVerified": true,
-  "answer": "Filled Square (◼️)",
-  "hint": "Analyze the rule applied from left to right.",
-  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "See the completed solution grid.",
+  "hint": "Start with rows, columns, or boxes that have the most given numbers.",
+  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261204-DQS1.png",
-  "generatedAt": "2026-12-04T06:03:22.436+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261204-XDV4.png",
+  "generatedAt": "2026-12-04T20:54:49.341+06:00"
 }
