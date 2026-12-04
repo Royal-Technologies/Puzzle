@@ -1,5 +1,5 @@
 {
-  "lastCategory": "sudoku",
+  "lastCategory": "matchstick",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -131,12 +131,13 @@
     "BP-20261203-PHLG",
     "BP-20261203-IAG4",
     "BP-20261204-DQS1",
-    "BP-20261204-XDV4"
+    "BP-20261204-XDV4",
+    "BP-20261204-LM9C"
   ],
   "categoryCounts": {
     "geometry": 14,
     "sudoku": 14,
-    "matchstick": 13,
+    "matchstick": 14,
     "logic": 13,
     "clock-calendar": 13,
     "visual-iq": 13,

@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261204-XDV4",
-  "category": "sudoku",
-  "subtype": "classic-9x9",
+  "puzzleId": "BP-20261204-LM9C",
+  "category": "matchstick",
+  "subtype": "move-matches",
   "difficulty": "hard",
-  "layout": "iznik-tiles",
-  "theme": "classic-ivory",
+  "layout": "scenic-kiswah-night",
+  "theme": "andalusian-olive",
   "answerVerified": true,
-  "answer": "See the completed solution grid.",
-  "hint": "Start with rows, columns, or boxes that have the most given numbers.",
-  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "Rearrange carefully — create 3 separate or overlapping unit squares.",
+  "hint": "You are allowed to move exactly 3 matchstick(s).",
+  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261204-XDV4.png",
-  "generatedAt": "2026-12-04T20:54:49.341+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261204-LM9C.png",
+  "generatedAt": "2026-12-05T02:33:58.496+06:00"
 }
