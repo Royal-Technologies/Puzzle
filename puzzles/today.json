@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261205-J1IG",
-  "category": "missing-number",
-  "subtype": "math-riddle",
+  "puzzleId": "BP-20261205-ATJ7",
+  "category": "word-puzzle",
+  "subtype": "rebus",
   "difficulty": "hard",
-  "layout": "kiswah-gold-ribbon",
-  "theme": "amethyst-violet",
+  "layout": "scenic-alabaster-gold",
+  "theme": "classic-ivory",
   "answerVerified": true,
-  "answer": "$0.05 or 5 cents (Ball = $0.05, Bat = $1.05; Total = $1.10)",
-  "hint": "Bat + Ball = 1.10, Bat = Ball + 1.00.",
-  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "\"I UNDERSTAND\" (The word STAND is placed physically over I)",
+  "hint": "Look closely at which word is over or under the other.",
+  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261205-J1IG.png",
-  "generatedAt": "2026-12-05T21:40:33.424+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261205-ATJ7.png",
+  "generatedAt": "2026-12-06T02:09:36.940+06:00"
 }
