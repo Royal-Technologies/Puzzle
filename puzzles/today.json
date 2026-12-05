@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261205-JVLP",
-  "category": "logic",
-  "subtype": "truth-lies",
+  "puzzleId": "BP-20261205-J1IG",
+  "category": "missing-number",
+  "subtype": "math-riddle",
   "difficulty": "hard",
-  "layout": "octagram-medallion",
-  "theme": "royal-maroon",
+  "layout": "kiswah-gold-ribbon",
+  "theme": "amethyst-violet",
   "answerVerified": true,
-  "answer": "Mia and Ned are both liars. Ora tells the truth.",
-  "hint": "If someone lies, their statement about themselves or others must be false.",
-  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "$0.05 or 5 cents (Ball = $0.05, Bat = $1.05; Total = $1.10)",
+  "hint": "Bat + Ball = 1.10, Bat = Ball + 1.00.",
+  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261205-JVLP.png",
-  "generatedAt": "2026-12-05T12:26:44.393+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261205-J1IG.png",
+  "generatedAt": "2026-12-05T21:40:33.424+06:00"
 }
