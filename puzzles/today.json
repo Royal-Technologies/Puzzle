@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261204-LM9C",
-  "category": "matchstick",
-  "subtype": "move-matches",
+  "puzzleId": "BP-20261205-JVLP",
+  "category": "logic",
+  "subtype": "truth-lies",
   "difficulty": "hard",
-  "layout": "scenic-kiswah-night",
-  "theme": "andalusian-olive",
+  "layout": "octagram-medallion",
+  "theme": "royal-maroon",
   "answerVerified": true,
-  "answer": "Rearrange carefully — create 3 separate or overlapping unit squares.",
-  "hint": "You are allowed to move exactly 3 matchstick(s).",
+  "answer": "Mia and Ned are both liars. Ora tells the truth.",
+  "hint": "If someone lies, their statement about themselves or others must be false.",
   "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261204-LM9C.png",
-  "generatedAt": "2026-12-05T02:33:58.496+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261205-JVLP.png",
+  "generatedAt": "2026-12-05T12:26:44.393+06:00"
 }
