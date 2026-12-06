@@ -1,5 +1,5 @@
 {
-  "lastCategory": "number-sequence",
+  "lastCategory": "clock-calendar",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -136,14 +136,15 @@
     "BP-20261205-JVLP",
     "BP-20261205-J1IG",
     "BP-20261205-ATJ7",
-    "BP-20261206-VDIP"
+    "BP-20261206-VDIP",
+    "BP-20261206-6836"
   ],
   "categoryCounts": {
     "geometry": 14,
     "sudoku": 14,
     "matchstick": 14,
     "logic": 14,
-    "clock-calendar": 13,
+    "clock-calendar": 14,
     "visual-iq": 13,
     "missing-number": 13,
     "number-sequence": 14,
