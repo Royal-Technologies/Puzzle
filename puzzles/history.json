@@ -1,5 +1,5 @@
 {
-  "lastCategory": "missing-number",
+  "lastCategory": "geometry",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -138,10 +138,11 @@
     "BP-20261205-ATJ7",
     "BP-20261206-VDIP",
     "BP-20261206-6836",
-    "BP-20261206-3CVD"
+    "BP-20261206-3CVD",
+    "BP-20261207-EOLG"
   ],
   "categoryCounts": {
-    "geometry": 14,
+    "geometry": 15,
     "sudoku": 14,
     "matchstick": 14,
     "logic": 14,

@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261206-3CVD",
-  "category": "missing-number",
-  "subtype": "number-triangle",
+  "puzzleId": "BP-20261207-EOLG",
+  "category": "geometry",
+  "subtype": "area-perimeter",
   "difficulty": "hard",
   "layout": "scenic-kiswah-night",
-  "theme": "warm-parchment",
+  "theme": "desert-amber",
   "answerVerified": true,
-  "answer": "21 (Rule: Top × (Left + Right) = 3 × (4 + 3) = 21)",
-  "hint": "Multiply the top apex number by the sum of the bottom two numbers.",
-  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "184 cm²",
+  "hint": "Area = large rectangle − small rectangle cut out",
+  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261206-3CVD.png",
-  "generatedAt": "2026-12-07T02:10:19.219+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261207-EOLG.png",
+  "generatedAt": "2026-12-07T12:41:33.527+06:00"
 }
