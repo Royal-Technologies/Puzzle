@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261207-EOLG",
-  "category": "geometry",
-  "subtype": "area-perimeter",
+  "puzzleId": "BP-20261207-0T8E",
+  "category": "sudoku",
+  "subtype": "classic-9x9",
   "difficulty": "hard",
-  "layout": "scenic-kiswah-night",
-  "theme": "desert-amber",
+  "layout": "scenic-alabaster-gold",
+  "theme": "classic-ivory",
   "answerVerified": true,
-  "answer": "184 cm²",
-  "hint": "Area = large rectangle − small rectangle cut out",
+  "answer": "See the completed solution grid.",
+  "hint": "Start with rows, columns, or boxes that have the most given numbers.",
   "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261207-EOLG.png",
-  "generatedAt": "2026-12-07T12:41:33.527+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261207-0T8E.png",
+  "generatedAt": "2026-12-08T01:40:53.463+06:00"
 }
