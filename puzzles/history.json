@@ -1,5 +1,5 @@
 {
-  "lastCategory": "visual-pattern",
+  "lastCategory": "matchstick",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -141,12 +141,13 @@
     "BP-20261206-3CVD",
     "BP-20261207-EOLG",
     "BP-20261207-0T8E",
-    "BP-20261208-5AZ2"
+    "BP-20261208-5AZ2",
+    "BP-20261208-BDVU"
   ],
   "categoryCounts": {
     "geometry": 15,
     "sudoku": 15,
-    "matchstick": 14,
+    "matchstick": 15,
     "logic": 14,
     "clock-calendar": 14,
     "visual-iq": 13,
