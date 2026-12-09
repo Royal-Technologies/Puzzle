@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261209-WEB5",
-  "category": "word-puzzle",
-  "subtype": "rebus",
+  "puzzleId": "BP-20261209-0KFU",
+  "category": "logic",
+  "subtype": "syllogism",
   "difficulty": "hard",
-  "layout": "scenic-crimson-horizon",
-  "theme": "andalusian-olive",
+  "layout": "scenic-rehal-quran",
+  "theme": "amethyst-violet",
   "answerVerified": true,
-  "answer": "\"I UNDERSTAND\" (The word STAND is placed physically over I)",
-  "hint": "Look closely at which word is over or under the other.",
-  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "VALID — the conclusion logically follows.",
+  "hint": "Check if the conclusion MUST be true if both premises are true.",
+  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261209-WEB5.png",
-  "generatedAt": "2026-12-09T16:03:25.587+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261209-0KFU.png",
+  "generatedAt": "2026-12-10T03:06:58.563+06:00"
 }
