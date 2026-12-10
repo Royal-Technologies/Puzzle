@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261210-VJN6",
-  "category": "visual-pattern",
-  "subtype": "shape-transform",
+  "puzzleId": "BP-20261210-I429",
+  "category": "geometry",
+  "subtype": "missing-angle",
   "difficulty": "hard",
-  "layout": "octagram-medallion",
-  "theme": "imperial-black",
+  "layout": "royal-minimal",
+  "theme": "desert-amber",
   "answerVerified": true,
-  "answer": "Square inside Square (▣)",
-  "hint": "Analyze the rule applied from left to right.",
-  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "84°",
+  "hint": "Sum of interior angles of a hexagon = (6−2)×180° = 720°. Subtract the known angles from 720°.",
+  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261210-VJN6.png",
-  "generatedAt": "2026-12-10T19:23:54.067+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261210-I429.png",
+  "generatedAt": "2026-12-11T04:50:57.128+06:00"
 }
