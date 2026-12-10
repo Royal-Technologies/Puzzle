@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261209-0KFU",
-  "category": "logic",
-  "subtype": "syllogism",
+  "puzzleId": "BP-20261210-79PV",
+  "category": "visual-iq",
+  "subtype": "count-shapes",
   "difficulty": "hard",
-  "layout": "scenic-rehal-quran",
-  "theme": "amethyst-violet",
+  "layout": "scenic-golden-clouds",
+  "theme": "andalusian-olive",
   "answerVerified": true,
-  "answer": "VALID — the conclusion logically follows.",
-  "hint": "Check if the conclusion MUST be true if both premises are true.",
+  "answer": "Option B (16 Triangles (8 small single-cell, 4 medium corner triangles formed by 2 cells, and 4 large half-square diagonal triangles))",
+  "hint": "Count the smallest individual triangles first, then look for combinations that form larger triangles.",
   "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261209-0KFU.png",
-  "generatedAt": "2026-12-10T03:06:58.563+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261210-79PV.png",
+  "generatedAt": "2026-12-10T08:42:48.464+06:00"
 }
