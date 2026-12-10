@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261210-79PV",
-  "category": "visual-iq",
-  "subtype": "count-shapes",
+  "puzzleId": "BP-20261210-VJN6",
+  "category": "visual-pattern",
+  "subtype": "shape-transform",
   "difficulty": "hard",
-  "layout": "scenic-golden-clouds",
-  "theme": "andalusian-olive",
+  "layout": "octagram-medallion",
+  "theme": "imperial-black",
   "answerVerified": true,
-  "answer": "Option B (16 Triangles (8 small single-cell, 4 medium corner triangles formed by 2 cells, and 4 large half-square diagonal triangles))",
-  "hint": "Count the smallest individual triangles first, then look for combinations that form larger triangles.",
-  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "Square inside Square (▣)",
+  "hint": "Analyze the rule applied from left to right.",
+  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261210-79PV.png",
-  "generatedAt": "2026-12-10T08:42:48.464+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261210-VJN6.png",
+  "generatedAt": "2026-12-10T19:23:54.067+06:00"
 }
