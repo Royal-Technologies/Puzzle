@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261210-I429",
-  "category": "geometry",
-  "subtype": "missing-angle",
+  "puzzleId": "BP-20261211-4QVT",
+  "category": "sudoku",
+  "subtype": "classic-9x9",
   "difficulty": "hard",
-  "layout": "royal-minimal",
-  "theme": "desert-amber",
+  "layout": "scenic-alabaster-gold",
+  "theme": "royal-emerald",
   "answerVerified": true,
-  "answer": "84°",
-  "hint": "Sum of interior angles of a hexagon = (6−2)×180° = 720°. Subtract the known angles from 720°.",
-  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "See the completed solution grid.",
+  "hint": "Start with rows, columns, or boxes that have the most given numbers.",
+  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261210-I429.png",
-  "generatedAt": "2026-12-11T04:50:57.128+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261211-4QVT.png",
+  "generatedAt": "2026-12-11T11:37:00.323+06:00"
 }
