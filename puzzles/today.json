@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261211-48OE",
-  "category": "clock-calendar",
-  "subtype": "day-calculation",
+  "puzzleId": "BP-20261211-2UOW",
+  "category": "missing-number",
+  "subtype": "magic-square",
   "difficulty": "hard",
-  "layout": "illuminated-manuscript",
-  "theme": "imperial-black",
+  "layout": "scenic-kiswah-night",
+  "theme": "royal-emerald",
   "answerVerified": true,
-  "answer": "Sunday (77 ÷ 7 = 11 weeks with remainder 0 days)",
-  "hint": "Divide 77 by 7 and count forward by the remainder (0 days from Sunday).",
+  "answer": "14 (Target row/col must sum to 42)",
+  "hint": "Add the known numbers in the row or column containing the question mark, then subtract from 42.",
   "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261211-48OE.png",
-  "generatedAt": "2026-12-11T19:58:34.421+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261211-2UOW.png",
+  "generatedAt": "2026-12-12T05:36:03.029+06:00"
 }
