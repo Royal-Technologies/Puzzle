@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261211-2UOW",
-  "category": "missing-number",
-  "subtype": "magic-square",
+  "puzzleId": "BP-20261212-F8EF",
+  "category": "number-sequence",
+  "subtype": "mixed-rule",
   "difficulty": "hard",
-  "layout": "scenic-kiswah-night",
-  "theme": "royal-emerald",
+  "layout": "geometric-mandala",
+  "theme": "royal-maroon",
   "answerVerified": true,
-  "answer": "14 (Target row/col must sum to 42)",
-  "hint": "Add the known numbers in the row or column containing the question mark, then subtract from 42.",
-  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "36, 49",
+  "hint": "Think about square numbers.",
+  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261211-2UOW.png",
-  "generatedAt": "2026-12-12T05:36:03.029+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261212-F8EF.png",
+  "generatedAt": "2026-12-12T11:34:29.376+06:00"
 }

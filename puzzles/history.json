@@ -1,5 +1,5 @@
 {
-  "lastCategory": "missing-number",
+  "lastCategory": "number-sequence",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -152,7 +152,8 @@
     "BP-20261210-I429",
     "BP-20261211-4QVT",
     "BP-20261211-48OE",
-    "BP-20261211-2UOW"
+    "BP-20261211-2UOW",
+    "BP-20261212-F8EF"
   ],
   "categoryCounts": {
     "geometry": 16,
@@ -162,7 +163,7 @@
     "clock-calendar": 15,
     "visual-iq": 15,
     "missing-number": 15,
-    "number-sequence": 15,
+    "number-sequence": 16,
     "visual-pattern": 15,
     "word-puzzle": 15
   }
