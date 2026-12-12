@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261212-Q6S6",
-  "category": "matchstick",
-  "subtype": "move-matches",
+  "puzzleId": "BP-20261212-RHTN",
+  "category": "logic",
+  "subtype": "syllogism",
   "difficulty": "hard",
-  "layout": "scenic-alabaster-gold",
-  "theme": "royal-emerald",
+  "layout": "architectural-pillars",
+  "theme": "ottoman-turquoise",
   "answerVerified": true,
-  "answer": "Rearrange carefully — create 3 separate or overlapping unit squares.",
-  "hint": "You are allowed to move exactly 3 matchstick(s).",
-  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "VALID — the conclusion logically follows.",
+  "hint": "Check if the conclusion MUST be true if both premises are true.",
+  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261212-Q6S6.png",
-  "generatedAt": "2026-12-12T19:55:35.538+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261212-RHTN.png",
+  "generatedAt": "2026-12-13T04:15:54.445+06:00"
 }
