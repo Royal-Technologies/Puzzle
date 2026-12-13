@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261213-HF1L",
-  "category": "word-puzzle",
-  "subtype": "rebus",
+  "puzzleId": "BP-20261213-B0UD",
+  "category": "visual-iq",
+  "subtype": "matrix-2x2",
   "difficulty": "hard",
-  "layout": "scenic-mountain-twilight",
-  "theme": "desert-amber",
+  "layout": "scenic-medina-sanctuary",
+  "theme": "midnight-navy",
   "answerVerified": true,
-  "answer": "\"MIND OVER MATTER\" (MIND is located physically over MATTER)",
-  "hint": "The top word is \"over\" the bottom word.",
-  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "Option C (SQUARE with 3 dots — in each row, the dot count increases by 1 from left to right: 2 + 1 = 3)",
+  "hint": "Look horizontally from left to right: observe what changes and what stays the same.",
+  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261213-HF1L.png",
-  "generatedAt": "2026-12-13T18:00:23.561+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261213-B0UD.png",
+  "generatedAt": "2026-12-14T03:42:55.120+06:00"
 }

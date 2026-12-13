@@ -1,5 +1,5 @@
 {
-  "lastCategory": "word-puzzle",
+  "lastCategory": "visual-iq",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -157,7 +157,8 @@
     "BP-20261212-Q6S6",
     "BP-20261212-RHTN",
     "BP-20261213-N0JO",
-    "BP-20261213-HF1L"
+    "BP-20261213-HF1L",
+    "BP-20261213-B0UD"
   ],
   "categoryCounts": {
     "geometry": 16,
@@ -165,7 +166,7 @@
     "matchstick": 16,
     "logic": 16,
     "clock-calendar": 16,
-    "visual-iq": 15,
+    "visual-iq": 16,
     "missing-number": 15,
     "number-sequence": 16,
     "visual-pattern": 15,
