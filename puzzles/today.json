@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261212-RHTN",
-  "category": "logic",
-  "subtype": "syllogism",
+  "puzzleId": "BP-20261213-N0JO",
+  "category": "clock-calendar",
+  "subtype": "day-calculation",
   "difficulty": "hard",
-  "layout": "architectural-pillars",
-  "theme": "ottoman-turquoise",
+  "layout": "scenic-alabaster-gold",
+  "theme": "royal-maroon",
   "answerVerified": true,
-  "answer": "VALID — the conclusion logically follows.",
-  "hint": "Check if the conclusion MUST be true if both premises are true.",
+  "answer": "Saturday (66 ÷ 7 = 9 weeks with remainder 3 days)",
+  "hint": "Divide 66 by 7 and count forward by the remainder (3 days from Wednesday).",
   "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261212-RHTN.png",
-  "generatedAt": "2026-12-13T04:15:54.445+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261213-N0JO.png",
+  "generatedAt": "2026-12-13T10:08:56.407+06:00"
 }
