@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261213-N0JO",
-  "category": "clock-calendar",
-  "subtype": "day-calculation",
+  "puzzleId": "BP-20261213-HF1L",
+  "category": "word-puzzle",
+  "subtype": "rebus",
   "difficulty": "hard",
-  "layout": "scenic-alabaster-gold",
-  "theme": "royal-maroon",
+  "layout": "scenic-mountain-twilight",
+  "theme": "desert-amber",
   "answerVerified": true,
-  "answer": "Saturday (66 ÷ 7 = 9 weeks with remainder 3 days)",
-  "hint": "Divide 66 by 7 and count forward by the remainder (3 days from Wednesday).",
-  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "\"MIND OVER MATTER\" (MIND is located physically over MATTER)",
+  "hint": "The top word is \"over\" the bottom word.",
+  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261213-N0JO.png",
-  "generatedAt": "2026-12-13T10:08:56.407+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261213-HF1L.png",
+  "generatedAt": "2026-12-13T18:00:23.561+06:00"
 }
