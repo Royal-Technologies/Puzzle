@@ -1,5 +1,5 @@
 {
-  "lastCategory": "number-sequence",
+  "lastCategory": "matchstick",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -162,12 +162,13 @@
     "BP-20261214-YS27",
     "BP-20261214-KYK4",
     "BP-20261215-GUF0",
-    "BP-20261215-KM6A"
+    "BP-20261215-KM6A",
+    "BP-20261215-MSX6"
   ],
   "categoryCounts": {
     "geometry": 17,
     "sudoku": 17,
-    "matchstick": 16,
+    "matchstick": 17,
     "logic": 16,
     "clock-calendar": 16,
     "visual-iq": 16,
