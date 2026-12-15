@@ -1,5 +1,5 @@
 {
-  "lastCategory": "sudoku",
+  "lastCategory": "missing-number",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -160,7 +160,8 @@
     "BP-20261213-HF1L",
     "BP-20261213-B0UD",
     "BP-20261214-YS27",
-    "BP-20261214-KYK4"
+    "BP-20261214-KYK4",
+    "BP-20261215-GUF0"
   ],
   "categoryCounts": {
     "geometry": 17,
@@ -169,7 +170,7 @@
     "logic": 16,
     "clock-calendar": 16,
     "visual-iq": 16,
-    "missing-number": 15,
+    "missing-number": 16,
     "number-sequence": 16,
     "visual-pattern": 15,
     "word-puzzle": 16
