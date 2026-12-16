@@ -1,5 +1,5 @@
 {
-  "lastCategory": "clock-calendar",
+  "lastCategory": "visual-iq",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -165,7 +165,8 @@
     "BP-20261215-KM6A",
     "BP-20261215-MSX6",
     "BP-20261216-DCS8",
-    "BP-20261216-A243"
+    "BP-20261216-A243",
+    "BP-20261216-FIU9"
   ],
   "categoryCounts": {
     "geometry": 17,
@@ -173,7 +174,7 @@
     "matchstick": 17,
     "logic": 16,
     "clock-calendar": 17,
-    "visual-iq": 16,
+    "visual-iq": 17,
     "missing-number": 16,
     "number-sequence": 17,
     "visual-pattern": 16,
