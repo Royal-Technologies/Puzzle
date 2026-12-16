@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261216-DCS8",
-  "category": "visual-pattern",
-  "subtype": "matrix-pattern",
+  "puzzleId": "BP-20261216-A243",
+  "category": "clock-calendar",
+  "subtype": "day-calculation",
   "difficulty": "hard",
-  "layout": "scenic-mosque-dusk",
+  "layout": "scenic-kiswah-night",
   "theme": "desert-amber",
   "answerVerified": true,
-  "answer": "■",
-  "hint": "Notice each row and column contains each symbol exactly once (Latin square rule).",
-  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "Wednesday (46 ÷ 7 = 6 weeks with remainder 4 days)",
+  "hint": "Divide 46 by 7 and count forward by the remainder (4 days from Saturday).",
+  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261216-DCS8.png",
-  "generatedAt": "2026-12-16T08:22:58.403+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261216-A243.png",
+  "generatedAt": "2026-12-16T11:45:30.632+06:00"
 }
