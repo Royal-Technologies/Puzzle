@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261216-BHCP",
-  "category": "logic",
-  "subtype": "grid-logic",
+  "puzzleId": "BP-20261217-5JDZ",
+  "category": "geometry",
+  "subtype": "area-perimeter",
   "difficulty": "hard",
-  "layout": "scenic-alabaster-gold",
-  "theme": "classic-ivory",
+  "layout": "alhambra-palace",
+  "theme": "midnight-navy",
   "answerVerified": true,
-  "answer": "Alex → Fish, Beth → Bird, Cole → Dog, Dana → Cat",
-  "hint": "Use process of elimination. Mark what's impossible to find what's certain.",
+  "answer": "112 cm²",
+  "hint": "Area = large rectangle − small rectangle cut out",
   "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261216-BHCP.png",
-  "generatedAt": "2026-12-17T02:55:19.772+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261217-5JDZ.png",
+  "generatedAt": "2026-12-17T10:55:02.099+06:00"
 }
