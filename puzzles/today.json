@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261217-XXBN",
-  "category": "visual-pattern",
-  "subtype": "matrix-pattern",
+  "puzzleId": "BP-20261218-FVA4",
+  "category": "matchstick",
+  "subtype": "fix-equation",
   "difficulty": "hard",
-  "layout": "mihrab-arch",
-  "theme": "classic-ivory",
+  "layout": "scenic-golden-clouds",
+  "theme": "imperial-black",
   "answerVerified": true,
-  "answer": "✖",
-  "hint": "Notice each row and column contains each symbol exactly once (Latin square rule).",
-  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "9-1=8 or 0+8=8",
+  "hint": "Think about which single matchstick can be removed and relocated to change a digit or operator.",
+  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261217-XXBN.png",
-  "generatedAt": "2026-12-17T23:49:23.728+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261218-FVA4.png",
+  "generatedAt": "2026-12-18T10:16:56.009+06:00"
 }
