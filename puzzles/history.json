@@ -1,5 +1,5 @@
 {
-  "lastCategory": "number-sequence",
+  "lastCategory": "logic",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -173,13 +173,14 @@
     "BP-20261217-Z04Q",
     "BP-20261217-XXBN",
     "BP-20261218-FVA4",
-    "BP-20261218-2YCT"
+    "BP-20261218-2YCT",
+    "BP-20261218-FUHB"
   ],
   "categoryCounts": {
     "geometry": 18,
     "sudoku": 17,
     "matchstick": 18,
-    "logic": 17,
+    "logic": 18,
     "clock-calendar": 17,
     "visual-iq": 17,
     "missing-number": 17,

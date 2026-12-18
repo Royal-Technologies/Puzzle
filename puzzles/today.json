@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261218-2YCT",
-  "category": "number-sequence",
-  "subtype": "mixed-rule",
+  "puzzleId": "BP-20261218-FUHB",
+  "category": "logic",
+  "subtype": "truth-lies",
   "difficulty": "hard",
-  "layout": "iznik-tiles",
+  "layout": "alhambra-palace",
   "theme": "midnight-navy",
   "answerVerified": true,
-  "answer": "36, 49",
-  "hint": "Think about square numbers.",
-  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "Mia and Ned are both liars. Ora tells the truth.",
+  "hint": "If someone lies, their statement about themselves or others must be false.",
+  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261218-2YCT.png",
-  "generatedAt": "2026-12-18T18:51:00.211+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261218-FUHB.png",
+  "generatedAt": "2026-12-18T23:33:33.200+06:00"
 }
