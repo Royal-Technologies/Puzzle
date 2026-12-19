@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261219-5TXJ",
-  "category": "word-puzzle",
-  "subtype": "anagram",
+  "puzzleId": "BP-20261219-D551",
+  "category": "clock-calendar",
+  "subtype": "time-elapsed",
   "difficulty": "hard",
-  "layout": "scenic-crimson-horizon",
-  "theme": "royal-emerald",
+  "layout": "geometric-mandala",
+  "theme": "royal-maroon",
   "answerVerified": true,
-  "answer": "DIAMETER",
-  "hint": "Straight line passing from side to side through the center of a circle",
+  "answer": "3 hours 40 minutes",
+  "hint": "Break into steps: count the hours first, then the remaining minutes.",
   "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261219-5TXJ.png",
-  "generatedAt": "2026-12-19T10:12:39.374+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261219-D551.png",
+  "generatedAt": "2026-12-19T18:15:15.883+06:00"
 }
