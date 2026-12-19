@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261219-D551",
-  "category": "clock-calendar",
-  "subtype": "time-elapsed",
+  "puzzleId": "BP-20261219-C3A6",
+  "category": "sudoku",
+  "subtype": "classic-9x9",
   "difficulty": "hard",
-  "layout": "geometric-mandala",
-  "theme": "royal-maroon",
+  "layout": "scenic-alabaster-gold",
+  "theme": "warm-parchment",
   "answerVerified": true,
-  "answer": "3 hours 40 minutes",
-  "hint": "Break into steps: count the hours first, then the remaining minutes.",
+  "answer": "See the completed solution grid.",
+  "hint": "Start with rows, columns, or boxes that have the most given numbers.",
   "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261219-D551.png",
-  "generatedAt": "2026-12-19T18:15:15.883+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261219-C3A6.png",
+  "generatedAt": "2026-12-19T22:48:10.818+06:00"
 }
