@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261220-08EQ",
-  "category": "visual-iq",
-  "subtype": "spatial-rotation",
+  "puzzleId": "BP-20261220-Y1JA",
+  "category": "geometry",
+  "subtype": "missing-angle",
   "difficulty": "hard",
   "layout": "royal-minimal",
-  "theme": "classic-ivory",
+  "theme": "desert-amber",
   "answerVerified": true,
-  "answer": "Option C (Exact 180° rotation — notice that the red dot and arm preserve their true relative positions without being mirrored)",
-  "hint": "Follow the orientation of the red dot: when rotating 180°, track where the dot moves.",
-  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "135°",
+  "hint": "Sum of interior angles of a hexagon = (6−2)×180° = 720°. Subtract the known angles from 720°.",
+  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261220-08EQ.png",
-  "generatedAt": "2026-12-20T18:23:39.256+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261220-Y1JA.png",
+  "generatedAt": "2026-12-20T23:03:45.722+06:00"
 }
