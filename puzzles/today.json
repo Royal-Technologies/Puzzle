@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261219-C3A6",
-  "category": "sudoku",
-  "subtype": "classic-9x9",
+  "puzzleId": "BP-20261220-9EF6",
+  "category": "missing-number",
+  "subtype": "number-triangle",
   "difficulty": "hard",
-  "layout": "scenic-alabaster-gold",
-  "theme": "warm-parchment",
+  "layout": "iznik-tiles",
+  "theme": "royal-emerald",
   "answerVerified": true,
-  "answer": "See the completed solution grid.",
-  "hint": "Start with rows, columns, or boxes that have the most given numbers.",
-  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "56 (Rule: Top × (Left + Right) = 7 × (4 + 4) = 56)",
+  "hint": "Multiply the top apex number by the sum of the bottom two numbers.",
+  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261219-C3A6.png",
-  "generatedAt": "2026-12-19T22:48:10.818+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261220-9EF6.png",
+  "generatedAt": "2026-12-20T09:55:58.207+06:00"
 }
