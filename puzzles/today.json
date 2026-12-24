@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261224-G1E8",
-  "category": "visual-pattern",
-  "subtype": "matrix-pattern",
+  "puzzleId": "BP-20261224-PLGJ",
+  "category": "matchstick",
+  "subtype": "move-matches",
   "difficulty": "hard",
-  "layout": "scenic-golden-clouds",
-  "theme": "ottoman-turquoise",
+  "layout": "scenic-kiswah-night",
+  "theme": "amethyst-violet",
   "answerVerified": true,
-  "answer": "■",
-  "hint": "Notice each row and column contains each symbol exactly once (Latin square rule).",
-  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "Rearrange carefully — create 3 separate or overlapping unit squares.",
+  "hint": "You are allowed to move exactly 3 matchstick(s).",
+  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261224-G1E8.png",
-  "generatedAt": "2026-12-24T19:57:14.847+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261224-PLGJ.png",
+  "generatedAt": "2026-12-25T00:31:20.211+06:00"
 }
