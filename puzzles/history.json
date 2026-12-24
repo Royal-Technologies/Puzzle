@@ -1,5 +1,5 @@
 {
-  "lastCategory": "geometry",
+  "lastCategory": "visual-pattern",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -190,7 +190,8 @@
     "BP-20261223-CZ46",
     "BP-20261223-JMJ8",
     "BP-20261223-ZAFM",
-    "BP-20261224-1JYK"
+    "BP-20261224-1JYK",
+    "BP-20261224-G1E8"
   ],
   "categoryCounts": {
     "geometry": 20,
@@ -201,7 +202,7 @@
     "visual-iq": 19,
     "missing-number": 19,
     "number-sequence": 19,
-    "visual-pattern": 18,
+    "visual-pattern": 19,
     "word-puzzle": 19
   }
 }

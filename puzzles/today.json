@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261224-1JYK",
-  "category": "geometry",
-  "subtype": "shaded-region",
+  "puzzleId": "BP-20261224-G1E8",
+  "category": "visual-pattern",
+  "subtype": "matrix-pattern",
   "difficulty": "hard",
-  "layout": "iznik-tiles",
-  "theme": "classic-ivory",
+  "layout": "scenic-golden-clouds",
+  "theme": "ottoman-turquoise",
   "answerVerified": true,
-  "answer": "65 cm²",
-  "hint": "Shaded = Rectangle area − Triangle area",
-  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "■",
+  "hint": "Notice each row and column contains each symbol exactly once (Latin square rule).",
+  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261224-1JYK.png",
-  "generatedAt": "2026-12-24T11:10:14.578+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261224-G1E8.png",
+  "generatedAt": "2026-12-24T19:57:14.847+06:00"
 }
