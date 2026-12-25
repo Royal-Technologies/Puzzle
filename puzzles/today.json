@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261225-F3K0",
-  "category": "logic",
-  "subtype": "grid-logic",
+  "puzzleId": "BP-20261225-FHOU",
+  "category": "number-sequence",
+  "subtype": "mixed-rule",
   "difficulty": "hard",
-  "layout": "celestial-crescent",
-  "theme": "warm-parchment",
+  "layout": "scenic-mosque-dusk",
+  "theme": "ottoman-turquoise",
   "answerVerified": true,
-  "answer": "Alex → Fish, Beth → Bird, Cole → Dog, Dana → Cat",
-  "hint": "Use process of elimination. Mark what's impossible to find what's certain.",
-  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "36, 49",
+  "hint": "Think about square numbers.",
+  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261225-F3K0.png",
-  "generatedAt": "2026-12-25T10:55:50.086+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261225-FHOU.png",
+  "generatedAt": "2026-12-25T19:52:55.289+06:00"
 }
