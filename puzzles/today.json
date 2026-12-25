@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261224-PLGJ",
-  "category": "matchstick",
-  "subtype": "move-matches",
+  "puzzleId": "BP-20261225-F3K0",
+  "category": "logic",
+  "subtype": "grid-logic",
   "difficulty": "hard",
-  "layout": "scenic-kiswah-night",
-  "theme": "amethyst-violet",
+  "layout": "celestial-crescent",
+  "theme": "warm-parchment",
   "answerVerified": true,
-  "answer": "Rearrange carefully — create 3 separate or overlapping unit squares.",
-  "hint": "You are allowed to move exactly 3 matchstick(s).",
+  "answer": "Alex → Fish, Beth → Bird, Cole → Dog, Dana → Cat",
+  "hint": "Use process of elimination. Mark what's impossible to find what's certain.",
   "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261224-PLGJ.png",
-  "generatedAt": "2026-12-25T00:31:20.211+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261225-F3K0.png",
+  "generatedAt": "2026-12-25T10:55:50.086+06:00"
 }
