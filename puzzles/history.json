@@ -1,5 +1,5 @@
 {
-  "lastCategory": "sudoku",
+  "lastCategory": "visual-iq",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -196,7 +196,8 @@
     "BP-20261225-F3K0",
     "BP-20261225-FHOU",
     "BP-20261225-L2RT",
-    "BP-20261226-D9EZ"
+    "BP-20261226-D9EZ",
+    "BP-20261226-PD77"
   ],
   "categoryCounts": {
     "geometry": 20,
@@ -204,7 +205,7 @@
     "matchstick": 20,
     "logic": 20,
     "clock-calendar": 20,
-    "visual-iq": 19,
+    "visual-iq": 20,
     "missing-number": 19,
     "number-sequence": 20,
     "visual-pattern": 19,
