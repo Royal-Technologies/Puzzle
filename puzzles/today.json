@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261226-PD77",
-  "category": "visual-iq",
-  "subtype": "matrix-2x2",
+  "puzzleId": "BP-20261226-XID0",
+  "category": "missing-number",
+  "subtype": "magic-square",
   "difficulty": "hard",
-  "layout": "alhambra-palace",
+  "layout": "scenic-desert-stars",
   "theme": "ottoman-turquoise",
   "answerVerified": true,
-  "answer": "Option D (Triangle pointing Right — each figure in row 1 rotates 90° clockwise, so the upward triangle rotates to point right)",
-  "hint": "Look horizontally from left to right: observe what changes and what stays the same.",
-  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "12 (Target row/col must sum to 33)",
+  "hint": "Add the known numbers in the row or column containing the question mark, then subtract from 33.",
+  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261226-PD77.png",
-  "generatedAt": "2026-12-26T19:11:12.379+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261226-XID0.png",
+  "generatedAt": "2026-12-26T23:31:47.492+06:00"
 }
