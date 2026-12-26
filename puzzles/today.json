@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261225-L2RT",
-  "category": "clock-calendar",
-  "subtype": "day-calculation",
+  "puzzleId": "BP-20261226-D9EZ",
+  "category": "sudoku",
+  "subtype": "classic-9x9",
   "difficulty": "hard",
-  "layout": "scenic-desert-stars",
-  "theme": "midnight-navy",
+  "layout": "illuminated-manuscript",
+  "theme": "desert-amber",
   "answerVerified": true,
-  "answer": "Thursday (47 ÷ 7 = 6 weeks with remainder 5 days)",
-  "hint": "Divide 47 by 7 and count forward by the remainder (5 days from Saturday).",
-  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "See the completed solution grid.",
+  "hint": "Start with rows, columns, or boxes that have the most given numbers.",
+  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261225-L2RT.png",
-  "generatedAt": "2026-12-26T00:33:01.310+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261226-D9EZ.png",
+  "generatedAt": "2026-12-26T10:53:47.768+06:00"
 }
