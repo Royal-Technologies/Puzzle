@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261227-YMLP",
-  "category": "word-puzzle",
-  "subtype": "rebus",
+  "puzzleId": "BP-20261227-CGRD",
+  "category": "sudoku",
+  "subtype": "classic-9x9",
   "difficulty": "hard",
-  "layout": "scenic-kiswah-night",
+  "layout": "scenic-crimson-horizon",
   "theme": "amethyst-violet",
   "answerVerified": true,
-  "answer": "\"I UNDERSTAND\" (The word STAND is placed physically over I)",
-  "hint": "Look closely at which word is over or under the other.",
-  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "See the completed solution grid.",
+  "hint": "Start with rows, columns, or boxes that have the most given numbers.",
+  "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261227-YMLP.png",
-  "generatedAt": "2026-12-27T10:41:29.600+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261227-CGRD.png",
+  "generatedAt": "2026-12-27T19:23:55.514+06:00"
 }

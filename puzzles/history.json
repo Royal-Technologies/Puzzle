@@ -1,5 +1,5 @@
 {
-  "lastCategory": "word-puzzle",
+  "lastCategory": "sudoku",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -199,11 +199,12 @@
     "BP-20261226-D9EZ",
     "BP-20261226-PD77",
     "BP-20261226-XID0",
-    "BP-20261227-YMLP"
+    "BP-20261227-YMLP",
+    "BP-20261227-CGRD"
   ],
   "categoryCounts": {
     "geometry": 20,
-    "sudoku": 20,
+    "sudoku": 21,
     "matchstick": 20,
     "logic": 20,
     "clock-calendar": 20,
