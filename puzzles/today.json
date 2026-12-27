@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261227-CGRD",
-  "category": "sudoku",
-  "subtype": "classic-9x9",
+  "puzzleId": "BP-20261227-X1G5",
+  "category": "geometry",
+  "subtype": "missing-angle",
   "difficulty": "hard",
-  "layout": "scenic-crimson-horizon",
+  "layout": "scenic-kaaba-parchment",
   "theme": "amethyst-violet",
   "answerVerified": true,
-  "answer": "See the completed solution grid.",
-  "hint": "Start with rows, columns, or boxes that have the most given numbers.",
+  "answer": "149°",
+  "hint": "Sum of interior angles of a hexagon = (6−2)×180° = 720°. Subtract the known angles from 720°.",
   "caption": "💡 Can you solve today’s expert puzzle? Only 10% get this right on the first try! 🧩\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261227-CGRD.png",
-  "generatedAt": "2026-12-27T19:23:55.514+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261227-X1G5.png",
+  "generatedAt": "2026-12-27T23:54:59.022+06:00"
 }
