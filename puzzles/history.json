@@ -1,5 +1,5 @@
 {
-  "lastCategory": "matchstick",
+  "lastCategory": "clock-calendar",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -203,14 +203,15 @@
     "BP-20261227-CGRD",
     "BP-20261227-X1G5",
     "BP-20261228-TAES",
-    "BP-20261228-9MNK"
+    "BP-20261228-9MNK",
+    "BP-20261228-4SFN"
   ],
   "categoryCounts": {
     "geometry": 21,
     "sudoku": 21,
     "matchstick": 21,
     "logic": 20,
-    "clock-calendar": 20,
+    "clock-calendar": 21,
     "visual-iq": 20,
     "missing-number": 20,
     "number-sequence": 21,

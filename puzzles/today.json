@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261228-9MNK",
-  "category": "matchstick",
-  "subtype": "move-matches",
+  "puzzleId": "BP-20261228-4SFN",
+  "category": "clock-calendar",
+  "subtype": "day-calculation",
   "difficulty": "hard",
-  "layout": "illuminated-manuscript",
-  "theme": "royal-emerald",
+  "layout": "scenic-medina-sanctuary",
+  "theme": "royal-maroon",
   "answerVerified": true,
-  "answer": "Collapse the two rows into one row of 3 squares.",
-  "hint": "You are allowed to move exactly 4 matchstick(s).",
-  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "Tuesday (28 ÷ 7 = 4 weeks with remainder 0 days)",
+  "hint": "Divide 28 by 7 and count forward by the remainder (0 days from Tuesday).",
+  "caption": "🔥 Hard Level Challenge! Can you crack today’s Bright Path puzzle? Share your answer in the comments below! 🧠⚡\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261228-9MNK.png",
-  "generatedAt": "2026-12-28T22:45:00.859+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261228-4SFN.png",
+  "generatedAt": "2026-12-29T04:12:05.529+06:00"
 }
