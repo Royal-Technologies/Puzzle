@@ -1,5 +1,5 @@
 {
-  "lastCategory": "word-puzzle",
+  "lastCategory": "visual-pattern",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -205,7 +205,8 @@
     "BP-20261228-TAES",
     "BP-20261228-9MNK",
     "BP-20261228-4SFN",
-    "BP-20261229-0P8V"
+    "BP-20261229-0P8V",
+    "BP-20261229-16CG"
   ],
   "categoryCounts": {
     "geometry": 21,
@@ -216,7 +217,7 @@
     "visual-iq": 20,
     "missing-number": 20,
     "number-sequence": 21,
-    "visual-pattern": 19,
+    "visual-pattern": 20,
     "word-puzzle": 21
   }
 }
