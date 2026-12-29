@@ -1,5 +1,5 @@
 {
-  "lastCategory": "clock-calendar",
+  "lastCategory": "word-puzzle",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -204,7 +204,8 @@
     "BP-20261227-X1G5",
     "BP-20261228-TAES",
     "BP-20261228-9MNK",
-    "BP-20261228-4SFN"
+    "BP-20261228-4SFN",
+    "BP-20261229-0P8V"
   ],
   "categoryCounts": {
     "geometry": 21,
@@ -216,6 +217,6 @@
     "missing-number": 20,
     "number-sequence": 21,
     "visual-pattern": 19,
-    "word-puzzle": 20
+    "word-puzzle": 21
   }
 }
