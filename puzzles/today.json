@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261230-LXF7",
-  "category": "visual-pattern",
-  "subtype": "shape-transform",
+  "puzzleId": "BP-20261230-RS64",
+  "category": "logic",
+  "subtype": "truth-lies",
   "difficulty": "hard",
-  "layout": "architectural-pillars",
-  "theme": "classic-ivory",
+  "layout": "octagram-medallion",
+  "theme": "amethyst-violet",
   "answerVerified": true,
-  "answer": "Filled Square (◼️)",
-  "hint": "Analyze the rule applied from left to right.",
+  "answer": "Jack is the only liar. Kim and Leo tell the truth.",
+  "hint": "If someone lies, their statement about themselves or others must be false.",
   "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261230-LXF7.png",
-  "generatedAt": "2026-12-30T11:18:09.459+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261230-RS64.png",
+  "generatedAt": "2026-12-30T20:24:29.980+06:00"
 }
