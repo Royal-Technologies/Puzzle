@@ -1,5 +1,5 @@
 {
-  "lastCategory": "logic",
+  "lastCategory": "geometry",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -209,10 +209,11 @@
     "BP-20261229-16CG",
     "BP-20261229-S3TJ",
     "BP-20261230-LXF7",
-    "BP-20261230-RS64"
+    "BP-20261230-RS64",
+    "BP-20261230-89VK"
   ],
   "categoryCounts": {
-    "geometry": 21,
+    "geometry": 22,
     "sudoku": 21,
     "matchstick": 21,
     "logic": 21,
