@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20261231-TP39",
-  "category": "sudoku",
-  "subtype": "classic-9x9",
+  "puzzleId": "BP-20261231-Q688",
+  "category": "number-sequence",
+  "subtype": "next-in-series",
   "difficulty": "hard",
-  "layout": "celestial-crescent",
-  "theme": "desert-amber",
+  "layout": "alhambra-palace",
+  "theme": "warm-parchment",
   "answerVerified": true,
-  "answer": "See the completed solution grid.",
-  "hint": "Start with rows, columns, or boxes that have the most given numbers.",
+  "answer": "169, 289",
+  "hint": "These are squares of prime numbers.",
   "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261231-TP39.png",
-  "generatedAt": "2026-12-31T11:20:59.525+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20261231-Q688.png",
+  "generatedAt": "2026-12-31T20:36:45.676+06:00"
 }
