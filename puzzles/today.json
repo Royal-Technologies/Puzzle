@@ -1,15 +1,15 @@
 {
-  "puzzleId": "BP-20270101-YS7G",
-  "category": "clock-calendar",
-  "subtype": "day-calculation",
+  "puzzleId": "BP-20270101-Q6IM",
+  "category": "word-puzzle",
+  "subtype": "rebus",
   "difficulty": "hard",
-  "layout": "scenic-mosque-dusk",
-  "theme": "classic-ivory",
+  "layout": "scenic-kiswah-night",
+  "theme": "warm-parchment",
   "answerVerified": true,
-  "answer": "Friday (19 ÷ 7 = 2 weeks with remainder 5 days)",
-  "hint": "Divide 19 by 7 and count forward by the remainder (5 days from Sunday).",
-  "caption": "⚡ Master Level IQ & Math Challenge from Bright Path! Drop your solution below. 🏆\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
+  "answer": "\"HEAD OVER HEELS\" (HEAD is positioned over HEELS)",
+  "hint": "Think of a common expression about falling in love.",
+  "caption": "🧠 Expert Brain Workout: Here is today’s challenging puzzle. What is your solution? 👇\n\nDrop your answer below! We'll pin the first correct solution in the comments. 🏆\n\n#BrightPath #MathematicsMarvels #HardPuzzle #ExpertChallenge #RoyalTechnologies #PuzzleOfTheDay #DailyBrainTeaser #MathPuzzles #LogicRiddle #SudokuChallenge",
   "imageUrl": "https://royal-technologies.github.io/Puzzle/puzzles/today.png",
-  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20270101-YS7G.png",
-  "generatedAt": "2027-01-01T20:59:51.401+06:00"
+  "archiveUrl": "https://royal-technologies.github.io/Puzzle/puzzles/BP-20270101-Q6IM.png",
+  "generatedAt": "2027-01-02T01:38:54.157+06:00"
 }
