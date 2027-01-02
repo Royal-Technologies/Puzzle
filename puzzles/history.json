@@ -1,5 +1,5 @@
 {
-  "lastCategory": "word-puzzle",
+  "lastCategory": "logic",
   "publishedIds": [
     "BP-20261026-M8X6",
     "BP-20261026-HJDD",
@@ -216,13 +216,14 @@
     "BP-20261231-0SFI",
     "BP-20270101-V2R8",
     "BP-20270101-YS7G",
-    "BP-20270101-Q6IM"
+    "BP-20270101-Q6IM",
+    "BP-20270102-7U4S"
   ],
   "categoryCounts": {
     "geometry": 22,
     "sudoku": 22,
     "matchstick": 22,
-    "logic": 21,
+    "logic": 22,
     "clock-calendar": 22,
     "visual-iq": 21,
     "missing-number": 21,
